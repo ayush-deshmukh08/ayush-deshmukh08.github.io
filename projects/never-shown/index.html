@@ -14,8 +14,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Grotesk:wght@400;500;700;800&family=JetBrains+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../assets/css/style.css?v=7">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Brygada+1918:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="../../assets/css/style.css?v=14">
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 <style>
   /* page-local: the pipeline strip, the sentence with its own "(done)" marks, the result bars */
@@ -23,10 +23,10 @@
   .flow li{position:relative;counter-increment:step;background:var(--card);border:3px solid var(--fg);border-radius:6px;
     box-shadow:5px 5px 0 var(--shadow);padding:.85rem .7rem .8rem;text-align:center}
   .flow li::before{content:counter(step);position:absolute;top:-.85rem;left:50%;transform:translateX(-50%);width:1.6rem;height:1.6rem;
-    border-radius:50%;background:var(--accent-hi);color:#211d19;border:2px solid var(--fg);font:800 .85rem/1.45rem "Space Grotesk",sans-serif}
+    border-radius:50%;background:var(--accent-hi);color:#211d19;border:2px solid var(--fg);font:800 .85rem/1.45rem Archivo,sans-serif}
   .flow li:not(:last-child)::after{content:"";position:absolute;right:-.85rem;top:50%;width:.8rem;height:3px;background:var(--fg)}
   .flow svg{width:2.2rem;height:2.2rem;margin:.35rem auto .3rem;display:block;stroke:var(--fg);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .flow b{display:block;font:700 .86rem/1.2 "Space Grotesk",sans-serif}
+  .flow b{display:block;font:700 .86rem/1.2 Archivo,sans-serif}
   .flow span{display:block;margin-top:.3rem;font-size:.74rem;line-height:1.35;color:var(--muted)}
   .flow li.win{background:var(--accent-hi)} .flow li.win b,.flow li.win span{color:#211d19} .flow li.win svg{stroke:#211d19}
   @media (max-width:760px){
@@ -39,7 +39,7 @@
   }
   .clips{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
   .clips figure{margin:0}
-  .clips figcaption{margin-top:.35rem;font:600 .8rem "Space Grotesk",sans-serif;text-align:center}
+  .clips figcaption{margin-top:.35rem;font:600 .8rem Archivo,sans-serif;text-align:center}
   @media (max-width:760px){.clips{grid-template-columns:repeat(2,1fr)}}
   .sentence{font:400 .82rem/2.1 "JetBrains Mono",monospace;background:var(--card);border:3px solid var(--fg);border-radius:6px;
     box-shadow:5px 5px 0 var(--shadow);padding:.8rem 1rem;margin:0 0 .8rem}
@@ -48,16 +48,16 @@
   .sentence .mark{font:700 1.05rem "Caveat",cursive;color:var(--accent-warm);margin-left:.15rem}
   .sentence .now{border-color:var(--accent-warm);background:color-mix(in oklch, var(--accent-warm) 14%, transparent);font-weight:700}
   .bars{background:var(--card);border:3px solid var(--fg);border-radius:6px;box-shadow:6px 6px 0 var(--shadow);padding:1rem 1.1rem .9rem;margin:0 0 .8rem}
-  .bars .legend{display:flex;flex-wrap:wrap;gap:1.1rem;margin:0 0 .8rem;font:500 .78rem "Space Grotesk",sans-serif;color:var(--fg)}
+  .bars .legend{display:flex;flex-wrap:wrap;gap:1.1rem;margin:0 0 .8rem;font:500 .78rem Archivo,sans-serif;color:var(--fg)}
   .bars .legend i{display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.35rem;vertical-align:-.1rem}
   .bars .row{display:grid;grid-template-columns:15rem 1fr;gap:.2rem .8rem;align-items:center;padding:.38rem 0;
     border-top:1px solid color-mix(in oklch, var(--fg) 12%, transparent)}
   .bars .row:first-of-type{border-top:0}
-  .bars .name{font:500 .8rem/1.25 "Space Grotesk",sans-serif;color:var(--fg)}
+  .bars .name{font:500 .8rem/1.25 Archivo,sans-serif;color:var(--fg)}
   .bars .name{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem}
   .bars .name small{display:block;color:var(--muted);font-weight:400;font-size:.7rem;margin:0}
   .bars .name .new{margin-left:0}
-  .bars .new{display:inline-block;margin-left:.3rem;padding:0 .3rem;border-radius:3px;background:var(--accent-hi);color:#211d19;font:700 .62rem/1.35 "Space Grotesk",sans-serif;vertical-align:.08rem}
+  .bars .new{display:inline-block;margin-left:.3rem;padding:0 .3rem;border-radius:3px;background:var(--accent-hi);color:#211d19;font:700 .7rem/1.35 Archivo,sans-serif;vertical-align:.08rem}
   .bars .track{display:grid;gap:2px;margin-right:2.2rem}
   .bars .bar{position:relative;height:.62rem;border-radius:0 4px 4px 0;min-width:2px}
   .bars .bar.s{background:var(--accent-warm)} .bars .bar.t{background:var(--accent-bold);opacity:.55}
@@ -67,7 +67,7 @@
   @media (max-width:560px){.bars .row{grid-template-columns:1fr}}
   .big{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin:0 0 1.6rem}
   .big div{background:var(--card);border:3px solid var(--fg);border-radius:6px;box-shadow:5px 5px 0 var(--shadow);padding:.7rem .8rem}
-  .big b{display:block;font:800 2rem/1 "Space Grotesk",sans-serif;color:var(--accent-warm)}
+  .big b{display:block;font:800 2rem/1 Archivo,sans-serif;color:var(--accent-warm)}
   .big span{display:block;margin-top:.35rem;font-size:.78rem;line-height:1.35;color:var(--fg)}
   @media (max-width:560px){.big{grid-template-columns:1fr}}
   .vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
@@ -75,13 +75,13 @@
   @media (max-width:640px){.vgrid{grid-template-columns:1fr}}
   .video-slot.sim{aspect-ratio:2/1}.video-slot.wide{aspect-ratio:1260/406}
   .video-slot.sim video,.video-slot.wide video{object-fit:contain}
-  .note{margin:1.2rem 0;padding:.85rem 1rem .85rem 1.1rem;border:2px solid var(--fg);border-left-width:7px;border-radius:4px;background:var(--card);font-size:.92rem;line-height:1.55}
-  .note b:first-child{display:block;font:700 .9rem/1.3 "Space Grotesk",sans-serif;margin-bottom:.25rem}
-  .note.why{border-left-color:var(--accent-bold)} .note.problem{border-left-color:var(--accent-warm)}
+  .note{margin:1.2rem 0;padding:.85rem 1rem .85rem 1.1rem;border:2px solid var(--fg);border-radius:4px;background:var(--card);font-size:.92rem;line-height:1.55}
+  .note b:first-child{display:block;font:700 .9rem/1.3 Archivo,sans-serif;margin-bottom:.25rem}
+  .note.why{box-shadow:4px 4px 0 var(--accent-bold)} .note.problem{box-shadow:4px 4px 0 var(--accent-warm)}
   .fails{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1.4rem}
   @media (max-width:760px){.fails{grid-template-columns:repeat(2,1fr)}}
   .fail{background:var(--card);border:2px solid var(--fg);border-radius:4px;padding:.7rem .8rem;display:flex;flex-direction:column}
-  .fail b{font:700 .84rem/1.25 "Space Grotesk",sans-serif}
+  .fail b{font:700 .84rem/1.25 Archivo,sans-serif}
   .fail p{margin:.3rem 0 .5rem;font-size:.8rem;line-height:1.45;color:var(--fg)}
   .fail span{margin-top:auto;font:700 .7rem/1.3 "JetBrains Mono",monospace;color:var(--accent-warm)}
   .qa h3{margin:1.4rem 0 .4rem;font:700 1.25rem/1.25 "Caveat",cursive;font-size:1.45rem;color:var(--accent-warm)}
@@ -90,9 +90,9 @@
   .journey{list-style:none;counter-reset:j;margin:1rem 0 1.6rem;padding:0 0 0 1.6rem;border-left:3px solid var(--fg)}
   .journey li{counter-increment:j;position:relative;margin:0 0 1rem;padding:.75rem .9rem;background:var(--card);border:2px solid var(--fg);border-radius:4px}
   .journey li::before{content:counter(j);position:absolute;left:-2.55rem;top:.7rem;width:1.7rem;height:1.7rem;border-radius:50%;border:2px solid var(--fg);
-    background:var(--bg);font:800 .85rem/1.55rem "Space Grotesk",sans-serif;text-align:center}
+    background:var(--bg);font:800 .85rem/1.55rem Archivo,sans-serif;text-align:center}
   .journey li.bad::before{background:var(--accent-warm);color:#fff}.journey li.mid::before{background:var(--accent-hi);color:#211d19}.journey li.good::before{background:var(--accent-bold);color:#fff}
-  .journey b{font:700 .95rem/1.3 "Space Grotesk",sans-serif}
+  .journey b{font:700 .95rem/1.3 Archivo,sans-serif}
   .journey p{margin:.25rem 0 .45rem;font-size:.88rem;line-height:1.5}
   .journey span{display:inline-block;font:700 .74rem/1.35 "JetBrains Mono",monospace;color:var(--accent-warm);margin-bottom:.3rem}
   .journey em{display:block;font-size:.86rem;line-height:1.45;color:var(--muted)}
@@ -120,17 +120,17 @@
   .paper .tbl{overflow-x:auto;margin:0 0 1.4rem}
   .paper .tbl table{border-collapse:collapse;width:100%;font-size:.86rem;background:var(--card);border:3px solid var(--fg);box-shadow:5px 5px 0 var(--shadow)}
   .paper .tbl th,.paper .tbl td{padding:.45rem .6rem;border-bottom:1px solid color-mix(in oklch, var(--fg) 15%, transparent);vertical-align:top}
-  .paper .tbl th{font:700 .8rem "Space Grotesk",sans-serif;text-align:left;border-bottom:2px solid var(--fg)}
+  .paper .tbl th{font:700 .8rem Archivo,sans-serif;text-align:left;border-bottom:2px solid var(--fg)}
   .paper .tbl sub{font-size:.78rem;color:var(--muted)}
   .paper table.gallery{width:100%;border-collapse:separate;border-spacing:.6rem;margin:0 -.6rem 1rem}
   .paper table.gallery td{vertical-align:top;font-size:.8rem;line-height:1.4;color:var(--muted)}
   .paper table.gallery video.v{width:100%;margin:0 0 .3rem}
   .paper blockquote{margin:0 0 1rem;padding:.6rem .9rem;border-left:5px solid var(--accent-warm);background:var(--card);font:400 .85rem/1.7 "JetBrains Mono",monospace}
   .paper pre{overflow-x:auto;background:var(--card);border:2px solid var(--fg);border-radius:4px;padding:.7rem .9rem;font-size:.8rem}
-  .paper h3{font:700 1.15rem/1.3 "Space Grotesk",sans-serif;margin:1.6rem 0 .5rem}
+  .paper h3{font:700 1.15rem/1.3 Archivo,sans-serif;margin:1.6rem 0 .5rem}
   .paper ul,.paper ol{line-height:1.6}
   .paper .bigplay{text-align:center;margin:1.4rem 0 2rem}
-  .paper .bigplay a{display:inline-block;text-decoration:none;font:800 1.15rem "Space Grotesk",sans-serif;color:var(--fg);background:var(--card);
+  .paper .bigplay a{display:inline-block;text-decoration:none;font:800 1.15rem Archivo,sans-serif;color:var(--fg);background:var(--card);
     border:3px solid var(--fg);border-radius:6px;box-shadow:5px 5px 0 var(--shadow);padding:.75rem 1.6rem}
   .paper .bigplay a:hover{background:var(--accent-hi);color:#211d19}
   .paper .clips{margin:0 0 .4rem}
@@ -139,10 +139,10 @@
   .paper .note{text-align:left}
   .paper .cards{list-style:none;padding:0;display:grid;gap:.7rem}
   .paper .cards li{background:var(--card);border:2px solid var(--fg);border-radius:4px;padding:.65rem .85rem;font-size:.93rem;line-height:1.55}
-  .paper .cards.hyp li{border-left:7px solid var(--accent-bold)}
-  .paper .cards.lim li{border-left:7px solid var(--accent-warm)}
+  .paper .cards.hyp li{box-shadow:4px 4px 0 var(--accent-bold)}
+  .paper .cards.lim li{box-shadow:4px 4px 0 var(--accent-warm)}
   .paper .verdict{display:inline-block;margin-left:.4rem;padding:.05rem .45rem;border-radius:3px;background:var(--accent-hi);color:#211d19;
-    font:700 .7rem/1.5 "Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.04em;vertical-align:.15rem}
+    font:700 .7rem/1.5 Archivo,sans-serif;text-transform:uppercase;letter-spacing:.04em;vertical-align:.15rem}
 </style>
 </head>
 <body>
