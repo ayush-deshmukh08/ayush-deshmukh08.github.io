@@ -58,7 +58,8 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // --- paper pages: play videos only while on screen (muted, so browsers allow it) ---
-  const vids = document.querySelectorAll('video[data-autoplay]');
+  // reduced motion: leave every clip on its poster
+  const vids = matchMedia('(prefers-reduced-motion: reduce)').matches ? [] : document.querySelectorAll('video[data-autoplay]');
   if ('IntersectionObserver' in window) {
     // a pause the viewer makes themselves sticks: scrolling back won't restart it
     const vio = new IntersectionObserver(entries => entries.forEach(e => {
